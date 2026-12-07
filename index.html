@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mộc An - Hương trầm an lành, cho cuộc sống an yên.">
+  <title>Mộc An | Hương trầm an lành</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Be+Vietnam+Pro:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="topline">HƯƠNG TRẦM AN LÀNH · CHO CUỘC SỐNG AN YÊN</div>
+  <nav class="nav wrap">
+    <a class="brand" href="#" onclick="switchPage('home');return false"><img src="assets/logo.webp" alt="Logo Mộc An"><span>MỘC AN<small>HƯƠNG TRẦM THIÊN NHIÊN</small></span></a>
+    <div class="main-nav" role="navigation" aria-label="Điều hướng chính">
+      <button class="nav-tab active" data-page="home" onclick="switchPage('home')">Trang chủ</button>
+      <button class="nav-tab" data-page="about" onclick="switchPage('about')">Giới thiệu</button>
+      <button class="nav-tab" data-page="policy" onclick="switchPage('policy')">Chính sách</button>
+      <button class="nav-tab" data-page="products" onclick="switchPage('products')">Sản phẩm</button>
+      <button class="nav-tab" data-page="knowledge" onclick="switchPage('knowledge')">Kiến thức</button>
+    </div>
+    <button class="cart-button" onclick="openCart()">Giỏ hàng <b id="cart-count">0</b></button>
+    <button class="mobile-nav-toggle" aria-label="Mở điều hướng" onclick="document.querySelector('.main-nav').classList.toggle('mobile-open')">☰</button>
+  </nav>
+</header>
+
+<main>
+<section class="hero page-section" id="trang-chu" data-page="home">
+  <div class="hero-shade"></div>
+  <div class="hero-content wrap">
+    <p class="eyebrow">TINH HOA TỪ THIÊN NHIÊN</p>
+    <h1>Hương trầm an lành<br><em>Cho cuộc sống an yên</em></h1>
+    <p>Gìn giữ nét đẹp truyền thống, lan tỏa hương thơm dịu nhẹ trong từng khoảnh khắc đời sống.</p>
+    <a class="btn btn-primary" href="#san-pham">Khám phá sản phẩm <span>↗</span></a>
+  </div>
+</section>
+
+<section class="intro section wrap page-section" id="gioi-thieu" data-page="about">
+  <div class="section-kicker">GIỚI THIỆU THƯƠNG HIỆU</div>
+  <div class="intro-grid"><div><p class="eyebrow">CÂU CHUYỆN MỘC AN</p><h2>Hương trầm an lành<br><em>Cho cuộc sống an yên</em></h2></div>
+  <div class="intro-copy"><p>Trầm hương từ lâu đã gắn liền với đời sống văn hóa và tinh thần của người Việt. Không chỉ mang hương thơm đặc trưng, trầm hương còn hiện diện trong các nghi lễ truyền thống, không gian thờ cúng và những khoảnh khắc thưởng thức hương thơm đầy tĩnh tại.</p><p>Xuất phát từ mong muốn đưa giá trị ấy đến gần hơn với cuộc sống hiện đại, Mộc An được định hướng trở thành thương hiệu cung cấp các sản phẩm trầm hương phục vụ nhu cầu thờ cúng, thưởng trầm, thư giãn và quà tặng. Mộc An mong muốn mỗi sản phẩm không chỉ đáp ứng nhu cầu sử dụng mà còn góp phần gìn giữ nét đẹp văn hóa thưởng trầm.</p></div></div>
+  <div class="about-panels"><article><span class="eyebrow">TẦM NHÌN</span><h3>Lan tỏa giá trị truyền thống</h3><p>Trở thành thương hiệu kinh doanh các sản phẩm trầm hương uy tín, được khách hàng tin tưởng lựa chọn; từng bước phát triển hệ thống kinh doanh trực tuyến và lan tỏa giá trị văn hóa trầm hương đến nhiều người tiêu dùng.</p></article><article><span class="eyebrow">SỨ MỆNH</span><h3>Chất lượng và tận tâm</h3><p>Mang đến cho khách hàng những sản phẩm trầm hương có thông tin minh bạch, chất lượng được chú trọng và phù hợp với nhiều nhu cầu sử dụng; đồng thời góp phần giới thiệu, gìn giữ và phát huy giá trị của trầm hương trong đời sống.</p></article></div>
+  <div class="core-values"><div><b>Chất lượng</b><span>Chú trọng chất lượng nguyên liệu và sản phẩm.</span></div><div><b>Minh bạch</b><span>Cung cấp thông tin rõ ràng về thành phần, nguồn gốc và quy cách.</span></div><div><b>Tận tâm</b><span>Tư vấn và hỗ trợ khách hàng chu đáo.</span></div><div><b>Truyền thống</b><span>Gìn giữ giá trị văn hóa của trầm hương.</span></div><div><b>Phát triển</b><span>Không ngừng cải thiện sản phẩm và trải nghiệm mua sắm trực tuyến.</span></div></div>
+  <div class="brand-commit"><h3>Cam kết từ Mộc An</h3><p>Cung cấp thông tin sản phẩm rõ ràng và trung thực; công khai giá bán, quy cách đóng gói và hướng dẫn sử dụng; đóng gói cẩn thận; hỗ trợ khách hàng trong và sau khi mua; tiếp nhận và giải quyết phản hồi theo chính sách đã công bố.</p></div>
+</section>
+
+<section class="policies section page-section" id="chinh-sach" data-page="policy"><div class="wrap"><div class="section-kicker">CHÍNH SÁCH MỘC AN</div><div class="section-heading"><div><p class="eyebrow">MUA SẮM AN TÂM</p><h2>Chính sách dành cho khách hàng</h2></div><p>Mộc An công khai các điều kiện mua hàng, thanh toán, giao nhận và hỗ trợ để khách hàng dễ dàng theo dõi.</p></div><div class="policy-grid">
+<article><h3>Đổi trả hàng</h3><p>Chấp nhận đổi trả khi sản phẩm bị lỗi kỹ thuật, hư hỏng hoặc giao không đúng đơn do lỗi từ phía Mộc An. Sản phẩm cần còn nguyên vẹn, chưa qua sử dụng và còn đầy đủ bao bì (nếu có). Khách hàng vui lòng cung cấp hình ảnh hoặc video tình trạng sản phẩm.</p><small><b>Thời gian:</b> liên hệ trong vòng 03 ngày kể từ ngày nhận hàng. Yêu cầu sau thời gian này sẽ được xem xét theo từng trường hợp.</small></article>
+<article><h3>Trường hợp không áp dụng đổi trả</h3><p>Sản phẩm đã qua sử dụng hoặc hư hỏng do lỗi khách hàng; sản phẩm bị thay đổi tình trạng ban đầu, không còn nguyên vẹn; khách hàng thay đổi ý định hoặc không còn nhu cầu sử dụng.</p></article>
+<article><h3>Chi phí và quy trình đổi trả</h3><p>Với sản phẩm lỗi hoặc giao sai do Mộc An, cửa hàng chịu toàn bộ chi phí vận chuyển đổi trả. Khách hàng liên hệ, cung cấp mã đơn cùng hình ảnh/video. Sau khi xác nhận đủ điều kiện, Mộc An hướng dẫn gửi lại và đổi sản phẩm mới hoặc hoàn tiền theo thỏa thuận.</p></article>
+<article><h3>Bảo mật thông tin</h3><p>Mộc An không mua bán hoặc trao đổi trái phép thông tin cá nhân. Chỉ chia sẻ thông tin cần thiết với đơn vị vận chuyển, thanh toán hoặc bên cung cấp dịch vụ liên quan để thực hiện đơn hàng và áp dụng biện pháp phù hợp để bảo vệ dữ liệu.</p></article>
+<article><h3>Đặt hàng và xác nhận</h3><p>Khách hàng đặt mua trực tiếp trên website. Đơn hàng chỉ được xác nhận sau khi Mộc An tiếp nhận và kiểm tra thông tin. Cửa hàng liên hệ qua điện thoại và email để xác nhận giao nhận. Nếu thông tin sai, không liên hệ được hoặc sản phẩm tạm hết, Mộc An sẽ thông báo để khách điều chỉnh. Có thể yêu cầu đổi hoặc hủy trước khi bàn giao cho đơn vị vận chuyển.</p></article>
+<article><h3>Thanh toán</h3><p>Khách hàng chỉ thực hiện thanh toán sau khi đơn hàng đã được xác nhận. Hình thức dự kiến gồm chuyển khoản ngân hàng hoặc ví điện tử MoMo, ZaloPay. Thông tin thanh toán được cung cấp khi nhân viên xác nhận đơn.</p></article>
+<article><h3>Giao hàng và vận chuyển</h3><p>Mộc An hỗ trợ giao hàng toàn quốc qua đơn vị vận chuyển phù hợp. Dự kiến nội thành TP.HCM: 1–2 ngày làm việc; các tỉnh, thành phố khác: 3–5 ngày làm việc. Phí vận chuyển tính theo địa chỉ nhận, trọng lượng và kích thước đơn hàng, được thông báo trước khi xác nhận.</p></article>
+<article><h3>Liên hệ hỗ trợ</h3><p>Hotline: <a href="tel:1900123456">1900 123456</a><br>Email: <a href="mailto:tramhuongmocan@gmail.com">tramhuongmocan@gmail.com</a><br>Thời gian làm việc: 08:00–20:30, Thứ Hai đến Chủ Nhật.</p></article>
+</div></div></section>
+
+<section class="products section page-section" id="san-pham" data-page="products">
+  <div class="wrap">
+    <div class="section-kicker">DANH MỤC SẢN PHẨM</div>
+    <div class="section-heading"><div><p class="eyebrow">TUYỂN CHỌN TỪ MỘC AN</p><h2>Sản phẩm nổi bật</h2></div><p>Từ nhang dùng hằng ngày đến bột trầm, tinh dầu và dụng cụ thưởng trầm, Mộc An cung cấp thông tin quy cách và giá bán rõ ràng để bạn lựa chọn.</p></div>
+    <div class="product-grid" id="product-grid"></div>
+    <div class="combo" id="uu-dai"><div><span class="eyebrow">COMBO ƯU ĐÃI</span><h3>Combo Thưởng Trầm Toàn Diện</h3><p>Bột trầm hương (MA-04) + Bộ dụng cụ đốt bột trầm (MA-06)</p></div><div class="combo-price"><del>780.000đ</del><strong>720.000đ</strong><button class="btn btn-light" onclick="addCombo()">Thêm combo vào giỏ</button></div></div>
+  </div>
+</section>
+
+<section class="knowledge section wrap page-section" id="kien-thuc" data-page="knowledge"><div class="section-kicker">GÓC KIẾN THỨC TRẦM HƯƠNG</div><div class="section-heading"><div><p class="eyebrow">CẨM NANG MỘC AN</p><h2>Hiểu đúng về hương trầm</h2></div><p>Những kiến thức cơ bản giúp bạn hiểu sản phẩm, lựa chọn phù hợp và sử dụng an toàn.</p></div>
+<div class="knowledge-feature"><div><span class="eyebrow">KIẾN THỨC CƠ BẢN</span><h3>Trầm hương là gì?</h3><p>Trầm hương hình thành trong cây dó bầu khi cây bị tổn thương hoặc chịu tác động từ môi trường và tích tụ nhựa thơm theo thời gian. Phần nguyên liệu có chứa dầu trầm được khai thác, xử lý và chế biến thành nhiều dạng sản phẩm.</p></div><div><span class="eyebrow">PHÂN LOẠI</span><h3>Các loại hương trầm phổ biến</h3><p><b>Theo nguồn gốc:</b> trầm tự nhiên, trầm trồng/cấy tạo và sản phẩm phối trộn hoặc có bổ sung hương liệu. <b>Theo hình thức:</b> nhang cây, nụ trầm, nhang khoanh, dăm hoặc bột trầm.</p></div></div>
+<div class="knowledge-grid"><article><h3>Cách nhận biết nhang trầm chất lượng</h3><p>Tìm hiểu bảng thành phần, nguồn gốc nguyên liệu, chất kết dính và thông tin hương liệu nếu có. Quan sát độ đồng đều, độ chắc và tình trạng bao bì. Màu sắc hay độ đậm của mùi riêng lẻ không đủ để kết luận chất lượng.</p></article><article><h3>Nhang trầm cây hay nhang trầm nụ?</h3><p>Nhang cây phù hợp nhu cầu thắp hương thường ngày và cách dùng đơn giản. Nhang nụ phù hợp thưởng hương hoặc dùng với lư đốt tương thích. Muốn tạo hiệu ứng thác khói cần loại nụ chuyên dụng có lỗ thoát khói ở đáy.</p></article><article><h3>Đặc điểm mùi hương</h3><p>Hương trầm có thể gợi sắc thái gỗ, ngọt dịu, nhựa thơm, cay ấm hoặc mùi khói khi gia nhiệt. Mùi thực tế thay đổi theo nguyên liệu, mức độ tích tụ nhựa, phương pháp chế biến và cách sử dụng.</p></article><article><h3>Chọn bột trầm hay tinh dầu?</h3><p>Bột trầm thường dùng với dụng cụ gia nhiệt chuyên dụng; tinh dầu dùng với thiết bị khuếch tán tương thích. Hãy xem hướng dẫn nhà sản xuất, quy cách, thành phần và điều kiện sử dụng trước khi chọn.</p></article><article><h3>Ý nghĩa hương trầm trong văn hóa Việt</h3><p>Nén hương gắn với nghi thức tưởng nhớ, tri ân và lòng thành kính trong các dịp giỗ chạp, ngày Tết, ngày rằm và sinh hoạt gia đình. Đây cũng là nét văn hóa thưởng hương được gìn giữ qua nhiều thế hệ.</p></article><article><h3>Bảo quản sản phẩm</h3><p>Giữ nhang, nụ và bột trầm ở nơi khô ráo, tránh ẩm, nước và ánh nắng trực tiếp. Đóng kín bao bì sau khi dùng để hạn chế hút ẩm, giảm hương hoặc phát sinh nấm mốc.</p></article></div>
+<div class="safety-note"><b>Lưu ý an toàn khi sử dụng:</b> Đốt trầm tạo khói, nên sử dụng ở nơi thông thoáng và tránh đốt liên tục trong phòng nhỏ, kín. Đặt sản phẩm trên đế chịu nhiệt, tránh xa rèm, giấy và vật dễ cháy; không để sản phẩm đang cháy mà không có người giám sát. Than đốt có thể phát sinh khí CO, không dùng than trong phòng kín. Hương trầm không phải phương pháp điều trị bệnh; nếu có vấn đề sức khỏe, hãy hỏi chuyên gia y tế.</div></section>
+
+<section class="checkout section wrap page-section" id="dat-hang" data-page="products">
+ <div class="section-kicker">ĐẶT HÀNG</div>
+ <div class="section-heading"><div><p class="eyebrow">MỘC AN ĐỒNG HÀNH CÙNG BẠN</p><h2>Thông tin đặt hàng</h2></div><p>Điền thông tin nhận hàng. Mộc An sẽ liên hệ xác nhận đơn trước khi thanh toán.</p></div>
+ <div class="checkout-layout">
+  <form id="order-form">
+   <div class="form-grid">
+    <label>Họ và tên<input name="name" required placeholder="Nguyễn Văn A"></label>
+    <label>Số điện thoại<input name="phone" required type="tel" placeholder="09xx xxx xxx"></label>
+    <label>Email<input name="email" required type="email" placeholder="email@example.com"></label>
+    <label>Địa chỉ nhận hàng<input name="address" required placeholder="Số nhà, đường, phường/xã, tỉnh/thành"></label>
+    <label class="full">Ghi chú<textarea name="note" rows="3" placeholder="Ghi chú thêm cho đơn hàng (nếu có)"></textarea></label>
+    <label class="full">Phương thức thanh toán<select name="payment"><option>Chuyển khoản ngân hàng (xác nhận sau)</option><option>Ví MoMo (xác nhận sau)</option><option>Ví ZaloPay (xác nhận sau)</option><option>Thanh toán khi nhận hàng (liên hệ xác nhận)</option></select></label>
+   </div>
+   <button class="btn btn-primary" type="submit">Gửi yêu cầu đặt hàng <span>↗</span></button>
+   <p class="form-hint">Đơn hàng chỉ được xác nhận sau khi shop kiểm tra thông tin. Bản demo hiện hiển thị xác nhận trên màn hình; chưa kết nối máy chủ để gửi email tự động hoặc xử lý thanh toán thật.</p>
+  </form>
+  <aside class="order-summary"><h3>Đơn hàng của bạn</h3><div id="summary-items">Chưa có sản phẩm trong giỏ.</div><div class="total"><span>Tạm tính</span><strong id="summary-total">0đ</strong></div><button class="text-button" onclick="openCart()">Xem / sửa giỏ hàng →</button></aside>
+ </div>
+ <div id="order-result" class="order-result" hidden></div>
+</section>
+
+
+
+
+
+
+
+
+
+
+</main>
+
+<footer class="footer">
+ <div class="wrap footer-grid">
+  <div><a class="brand footer-brand" href="#trang-chu"><img src="assets/logo.webp" alt=""><span>MỘC AN<small>HƯƠNG TRẦM THIÊN NHIÊN</small></span></a><p>Hương trầm an lành – Cho cuộc sống an yên.</p></div>
+  <div><b>Khám phá</b><a href="#gioi-thieu">Giới thiệu</a><a href="#san-pham">Sản phẩm</a><a href="#kien-thuc">Góc kiến thức</a></div>
+  <div><b>Hỗ trợ</b><a href="#chinh-sach">Chính sách</a><a href="#dat-hang">Đặt hàng</a><a href="mailto:tramhuongmocan@gmail.com">Email Mộc An</a></div>
+  <div><b>Liên hệ</b><span>1900 123456</span><span>tramhuongmocan@gmail.com</span><span>08:00–20:30 mỗi ngày</span></div>
+ </div>
+ <div class="copyright">© 2026 Mộc An. Website giới thiệu và đặt hàng mẫu.</div>
+</footer>
+
+<div class="cart-overlay" id="cart-overlay" onclick="if(event.target===this)closeCart()">
+ <div class="cart-panel"><button class="close" onclick="closeCart()">×</button><p class="eyebrow">MỘC AN</p><h2>Giỏ hàng</h2><div id="cart-items"></div><div class="total"><span>Tổng cộng</span><strong id="cart-total">0đ</strong></div><button class="btn btn-primary wide" onclick="closeCart();document.querySelector('#dat-hang').scrollIntoView({behavior:'smooth'})">Tiến hành đặt hàng</button></div>
+</div>
+<div class="shop-chat" id="shop-chat"><div class="chat-panel" id="chat-panel" aria-hidden="true"><div class="chat-head"><div><b>Mộc An</b><small>Hỗ trợ khách hàng</small></div><button onclick="toggleChat(false)" aria-label="Đóng chat">×</button></div><div class="chat-body"><div class="chat-messages" id="chat-messages" aria-live="polite"><p class="chat-greeting" id="chat-greeting">Shop Mộc An xin kính chào quý khách!!!, Quý khách đang quan tâm đến sản phẩm nào ạ?</p></div><p class="chat-caption">Chọn nhanh sản phẩm bạn muốn tìm hiểu:</p><div class="chat-choices"><button onclick="chooseChat('Nhang trầm cây')">Nhang trầm cây</button><button onclick="chooseChat('Nhang trầm nụ')">Nhang trầm nụ</button><button onclick="chooseChat('Nhang trầm vòng')">Nhang trầm vòng</button><button onclick="chooseChat('Bột trầm hương')">Bột trầm hương</button><button onclick="chooseChat('Tinh dầu trầm')">Tinh dầu trầm</button><button onclick="chooseChat('Bộ dụng cụ thưởng trầm')">Bộ dụng cụ</button></div><form class="chat-compose" id="chat-compose"><textarea id="chat-message" rows="2" maxlength="1000" placeholder="Nhập nội dung muốn nhắn cho shop..." aria-label="Nội dung tin nhắn" required></textarea><button type="submit" aria-label="Gửi tin nhắn">Gửi ↗</button></form><p class="chat-note">Khi gửi, website sẽ mở ứng dụng email để chuyển tin nhắn đến shop.</p><a class="chat-contact" href="mailto:tramhuongmocan@gmail.com?subject=Tu%20van%20san%20pham%20Moc%20An">Gửi email cho shop</a></div></div><button class="chat-launch" onclick="toggleChat()" aria-label="Nhắn tin cho shop"><span>✉</span><small>Nhắn tin</small></button></div>
+<div class="music-widget"><audio id="site-music" src="assets/nhac-moc-an.m4a" preload="auto" loop></audio><button id="music-toggle" type="button" onclick="toggleMusic()" aria-label="Phát hoặc tạm dừng nhạc"><span id="music-icon">♫</span><span id="music-label">Bật nhạc</span></button></div>
+<script src="script.js"></script>
+</body>
+</html>
